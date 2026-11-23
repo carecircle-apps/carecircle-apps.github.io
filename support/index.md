@@ -32,7 +32,7 @@ AI subscriptions are optional. Open AI options in the app to see plans, restore 
 
 ## Account deletion and privacy
 
-Caregivers can delete their account in More > Security > Delete Account. Family members can use the Account screen. Shared care history remains available to remaining circle members; names or information written into shared text may remain. Contact us for privacy or data-access requests involving that content. Do not include the care records in your initial email.
+Caregivers can delete their account in More > Account & security > Delete account. Family members can use the Account screen. Shared care history remains available to remaining circle members; names or information written into shared text may remain. Contact us for privacy or data-access requests involving that content. Do not include the care records in your initial email.
 
 Read the [Privacy Policy](/legal/privacy/) and [Terms of Use](/legal/terms/).
 
