@@ -4,9 +4,9 @@ permalink: /legal/privacy/
 title: "Privacy Policy"
 description: "How Juntos handles your data — what we collect, where it lives, and your rights over it."
 ---
-**Updated: November 22, 2026**
+**Updated: December 19, 2026**
 
-Juntos is a family-led care coordination app built by Ricardo Ochoa. This Privacy Policy explains what information we collect, how we use it, where it lives, and your rights over it. It's written to be understood, not just to satisfy a checklist.
+Juntos is a family-led care coordination app provided by Figure 8 Studios LLC, a California limited liability company ("Figure 8 Studios," "we," or "us"). This Privacy Policy explains what information we collect, how we use it, where it lives, and your rights over it. It's written to be understood, not just to satisfy a checklist.
 
 If you have questions, email **carecircle89@icloud.com**.
 
@@ -79,20 +79,22 @@ For the care-circle features described here, we use circle membership, roles, Po
 
 Both caregiver and family invite codes create a request that the circle’s original creator must approve. Having a code alone does not grant circle access. Existing approved memberships are not removed by introducing this approval process.
 
+When you request to join, the circle’s original creator sees your name and email address so they can decide on your request. Members of a circle, including family members, can see each other’s names and email addresses.
+
 In Chat, you can report a selected message or block its sender. A block hides messages between those two accounts; it does not remove either person from their circles or prevent access to other shared care features. You can manage blocked members in Chat. A narrow automated phrase filter rejects certain clearly abusive messages; it is not comprehensive, does not evaluate medical accuracy and can miss harmful content.
 
-Ricardo Ochoa reviews the private report queue daily and within 24 hours of a report. Depending on the review, the operator may remove a message or suspend chat posting. Reports are not visible to ordinary circle members. This process is not an emergency service or continuous monitoring. For immediate danger, contact local emergency services.
+Figure 8 Studios reviews the private report queue daily and within 24 hours of a report. Depending on the review, the operator may remove a message, suspend chat posting, or suspend or terminate the account that posted it. Reports are not visible to ordinary circle members. This process is not an emergency service or continuous monitoring. For immediate danger, contact local emergency services.
 
 Closed reports are scheduled for manual removal from the active database within 30 days after closure. This is an operator task, not an automated deletion job; a missed task can delay removal. Account deletion also removes linked reports according to their database relationships. Backups can retain earlier copies under the provider’s backup policy. Contact us if you need a retention or deletion review.
 
 ### AI processing (Anthropic Claude)
 
-When you enable AI sharing and send a question, your question and selected care context pass through **Juntos's server** to **Anthropic's Claude API**. Ricardo Ochoa supplies the provider account; you do not need to supply an API key. This processing can include sensitive health information you have chosen to record. Only share information you are authorized to share.
+When you enable AI sharing and send a question, your question and selected care context pass through **Juntos's server** to **Anthropic's Claude API**. Figure 8 Studios supplies the provider account; you do not need to supply an API key. This processing can include sensitive health information you have chosen to record. Only share information you are authorized to share.
 
 **Optional automatic Roadmap updates:** An authorized caregiver can separately enable milestone sharing and automatic updates for their account and selected circle in Plan → Sharing & automatic updates. This permission is separate from the sharing switch for AI questions and guided tools. When permitted by the refresh limits, Juntos checks after saved context changes, at sign-in or when returning to the app. It sends bounded excerpts of saved context documents, recent recorded shift observations and handoff notes, existing milestones, and selected unverified AI conversation memory from this device through Juntos’s server to Anthropic. A saved observation can be considered while its shift is active; the shift does not need to end first. A manual “Update milestones” check uses the same permission and sources. Remembered AI conversations can help identify topics but cannot establish patient facts or support a milestone on their own; new steps must be supported by a source document or recorded care observation. Detailed AI-organized milestones are displayed in caregiver view. Family view displays only generic roadmap topics, such as rehabilitation or coming home, without milestone titles, descriptions or source details; server access to detailed milestone rows is restricted to caregivers. The family overview uses only generic discussion-topic keys and does not indicate a confirmed clinical stage or completion percentage. This is not medical advice, a recovery assessment, or a guarantee of accuracy; review results against the original care records. New automated steps remain pending, and caregivers confirm completion. Automation does not change completion status. Manual edits take precedence over later automated updates. Turn the switch off to stop future automatic processing for that account and circle; this does not recall information already sent. Manual milestone updates include a trial of 10 successful checks per account, shared across its care circles. A successful check counts even if it finds no new milestones; failed or blocked checks and automatic updates do not consume this trial. Automatic refreshes have a separate company-funded limit. Neither type of milestone refresh deducts AI question credits. The refresh ledger stores consent, request timestamps, counters and content fingerprints, not additional copies of the source content. Unedited AI milestones are removed when their supporting context document, shift observation or shift record is deleted; shared milestones that people edited remain subject to the deletion limitations below.
 
-- Questions may also be sent to Juntos's server for safety and reference-library lookups. General answers may be cached within your circle with their question text; patient-context answers bypass that cache. The cache is separate from the quota service's encrypted retry store.
-- The current app does not automatically submit questions or AI answers to the general library-curation queue. Any older queued records require a separate retention review; they are not automatically published.
+- Questions may also be sent to Juntos's server for safety and reference-library lookups. Juntos does not keep a shared cache of AI answers.
+- The app does not submit questions or AI answers to a library-curation queue. Questions queued by older versions were deleted in December 2026.
 - The model receives the context selected for that request. Saved document text is searched for relevant passages, including later parts of a file. A full readable file can be included when it fits the request limit; otherwise the app supplies selected excerpts with document names and source details. Some saved files may be unreadable or omitted from a request. The originals are not shortened by this selection. An omitted passage is not evidence that the information is absent from the saved record; missing or outdated context can affect answers.
 - Anthropic processes submitted data under its applicable commercial terms and [privacy policy](https://www.anthropic.com/legal/privacy).
 - Juntos processes the request to provide the answer and enforce usage limits. The AI quota service does not retain plaintext prompts or context. Successful answers are encrypted for safe retries. Retry access expires after 24 hours. A scheduled cleanup removes expired encrypted retry answers from the active database; a service interruption can delay that cleanup. This is server encryption, not end-to-end encryption. Database backups may retain earlier encrypted copies under the hosting provider's backup retention. The app may separately retain answers in your conversation history.
@@ -123,6 +125,20 @@ You choose which photos and files the app may read. Text recognition runs on the
 
 ---
 
+## Service Providers
+
+Figure 8 Studios LLC uses these service providers to run Juntos:
+
+- **Supabase** hosts the database, sign-in and authentication, and cloud sync (AWS us-east-2).
+- **Anthropic** generates AI answers, guided drafts and milestone suggestions, only when you turn on AI sharing or milestone sharing.
+- **Resend** sends account emails, such as sign-up confirmation and password-reset messages, using your email address and the message content.
+
+Each of these providers receives only the information it needs and processes it only to provide its service to Figure 8 Studios LLC, and as its terms allow for security, abuse prevention and legal compliance. Each is required to protect that information with the same or equal protection described in this policy.
+
+**Apple** sells subscriptions and extra questions through the App Store and processes those purchases under its own terms and privacy policy, as part of your agreement with Apple. Juntos gives Apple only an account identifier that links a purchase to your Juntos account, and uses Apple's transaction information to check purchase status, as described under Apple purchases above.
+
+---
+
 ## What We Use Your Data For
 
 - **Provide the service:** show your patient information, sync across your devices, deliver chat messages
@@ -145,7 +161,7 @@ We do not use your data for:
 You can manage your account and permissions in the app, and request an export by email:
 
 - **Export your data** by emailing carecircle89@icloud.com
-- **Delete your account** via More → Account & security → Delete account, or Account in family view. This removes your active sign-in identity, profile and memberships and starts local account cleanup. The service removes attributable messages, shift updates and AI learnings linked to your account, along with supported new records tracked as exclusively yours. Shared circles and other members’ contributions are preserved; older or collaboratively edited records can remain, including names or information written into shared text. Other members’ accounts and contributions are not deleted. Apple subscriptions must be managed separately in Apple Subscriptions.
+- **Delete your account** via More → Account & security → Delete account, or Account in family view. This removes your active sign-in identity, profile and memberships and starts local account cleanup. The service removes attributable messages, shift updates and AI learnings linked to your account, along with supported new records tracked as exclusively yours. If you are the last member of a care circle, that circle and all of its care records are deleted too. Circles that still have other members, and those members’ contributions, are kept; older or collaboratively edited records in them can remain, including names or information written into shared text. Other members’ accounts and contributions are not deleted. Apple subscriptions must be managed separately in Apple Subscriptions.
 - **Sign out from any device** via More → Account & security → Sign out.
 - **Withdraw consent for AI processing** by switching off AI sharing in AI options.
 - **Leave a care circle** without deleting your account, through the care-circle management controls.
@@ -179,9 +195,9 @@ No system is completely secure. If a security incident requires notification, we
 ## Data Retention
 
 - **Account data:** the in-app deletion action removes the active sign-in identity, profile and memberships. It does not immediately remove every record held by the service, hosting backups or provider logs.
-- **Care circle data:** the current account-deletion flow removes attributable account contributions and supported exclusively authored records. Older records without reliable edit history and collaboratively edited care history can remain for other members. Removing an account link does not remove names or health information written into shared text. We do not currently apply a fixed automatic age-based deletion period to those shared records. Contact carecircle89@icloud.com to request removal of personal information that remains; we will assess the request and explain its outcome under applicable law. Leaving a circle and signing out are separate actions.
+- **Care circle data:** the current account-deletion flow removes attributable account contributions and supported exclusively authored records. A circle whose last member deletes their account is deleted with all of its records. In circles that still have members, older records without reliable edit history and collaboratively edited care history can remain for those members. Removing an account link does not remove names or health information written into shared text. We do not currently apply a fixed automatic age-based deletion period to those shared records. Contact carecircle89@icloud.com to request removal of personal information that remains; we will assess the request and explain its outcome under applicable law. Leaving a circle and signing out are separate actions.
 - **Purchase and security records:** some purchase-ownership and anti-abuse records remain after account deletion. They are separate from your active sign-in account. We have not established a single automatic deletion period for every operational record; do not assume that account deletion erases all of them.
-- **Provider systems and backups:** Supabase backups and logs, Anthropic processing records and Apple transaction records follow their applicable service arrangements. These copies can persist after a record is removed from the active app database. We do not promise a fixed deletion deadline for all provider-held copies.
+- **Provider systems and backups:** Supabase backups and logs, Anthropic processing records, Resend email delivery logs and Apple transaction records follow their applicable service arrangements. These copies can persist after a record is removed from the active app database. We do not promise a fixed deletion deadline for all provider-held copies.
 - **Requests:** email carecircle89@icloud.com for access, correction or deletion requests, including questions about information retained after account deletion. We will evaluate the request, identify applicable legal obligations and explain any retention limitation. We do not need your app password or API credentials to receive a request.
 
 ---
@@ -194,7 +210,7 @@ We may update this policy as Juntos evolves and will show the effective date of 
 
 ## Contact
 
-Ricardo Ochoa
+Figure 8 Studios LLC
 Email: **carecircle89@icloud.com**
 
 For privacy-specific questions: **carecircle89@icloud.com**

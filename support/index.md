@@ -6,7 +6,7 @@ permalink: /support/
 
 # Juntos support
 
-Juntos is operated by Ricardo Ochoa. For app support, account assistance or privacy requests, email [carecircle89@icloud.com](mailto:carecircle89@icloud.com).
+Juntos is operated by Figure 8 Studios LLC. For app support, account assistance or privacy requests, email [carecircle89@icloud.com](mailto:carecircle89@icloud.com).
 
 Please include your app version, iPhone model, and a description of the issue. Do not email passwords, payment-card details, or patient medical records. Remove personal information from screenshots before sending them.
 
@@ -18,7 +18,7 @@ Sign in using the email associated with your Juntos account. Use the password-re
 
 Use the controls beside a Chat message to report it with a reason or block the sender. Manage blocked members from Chat. A block hides messages between those two accounts; it does not remove circle membership or hide other shared care features. Reporting copies the selected message and its identifiers to a private Supabase review queue; it does not send the message to AI or automatically forward it by email.
 
-Ricardo Ochoa reviews the queue daily and within 24 hours. Confirmed violations may lead to message removal or suspension of chat posting. A narrow automated phrase filter also rejects certain abusive messages, but cannot detect every problem. This is not an emergency service. Closed reports are manually removed from the active database within 30 days after closure; this operator task is not automated, and provider backups may retain earlier copies.
+Figure 8 Studios reviews the queue daily and within 24 hours. Juntos has zero tolerance for objectionable content and abusive users. When reported content violates the Terms, we remove it and suspend or terminate the account that posted it within 24 hours. A narrow automated phrase filter also rejects certain abusive messages, but cannot detect every problem. This is not an emergency service. Closed reports are manually removed from the active database within 30 days after closure; this operator task is not automated, and provider backups may retain earlier copies.
 
 For support about a report, email the support address above without copying patient records or the full conversation.
 

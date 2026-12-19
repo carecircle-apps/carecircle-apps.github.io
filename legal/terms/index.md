@@ -4,9 +4,9 @@ permalink: /legal/terms/
 title: "Terms of Use"
 description: "The agreement that governs your use of Juntos, the family-led care coordination app."
 ---
-**Updated: November 2, 2026**
+**Updated: December 19, 2026**
 
-These Terms of Use ("Terms") govern your use of the Juntos mobile application and related services, provided by **Ricardo Ochoa** ("we," "us," "Ricardo Ochoa," or "Juntos"). By using Juntos, you agree to these Terms. If you don't agree, please do not use the app.
+These Terms of Use ("Terms") govern your use of the Juntos mobile application and related services, provided by **Figure 8 Studios LLC**, a California limited liability company ("Figure 8 Studios," "we," "us," or "Juntos"). By using Juntos, you agree to these Terms. If you don't agree, please do not use the app.
 
 If you have questions, email **carecircle89@icloud.com**.
 
@@ -84,7 +84,7 @@ You're responsible for ensuring you have the right to share Your Content (e.g., 
 
 ## 6. AI Features and Third-Party Services
 
-Juntos's AI questions use **Anthropic's Claude API** through Juntos's server and Ricardo Ochoa’s provider account. You do not need a personal API key. With your AI sharing permission, your question and selected care context are processed by Juntos and Anthropic as described in the Privacy Policy. Purchasing a subscription or extra questions does not automatically grant AI sharing permission.
+Juntos's AI questions use **Anthropic's Claude API** through Juntos's server and Figure 8 Studios’ provider account. You do not need a personal API key. With your AI sharing permission, your question and selected care context are processed by Juntos and Anthropic as described in the Privacy Policy. Purchasing a subscription or extra questions does not automatically grant AI sharing permission.
 
 Saved context documents and recorded care observations can inform questions, handoffs, preparation tools and optional milestone suggestions. Each request uses a bounded selection; a whole file is included only when it fits, and other requests use excerpts. The saved originals remain intact. An omitted detail is not evidence that it was never recorded. Remembered AI conversations are unverified background, stored locally for the same account and circle; selected excerpts may be included in later permitted requests. They do not establish clinical facts or change medication instructions.
 
@@ -110,18 +110,20 @@ When using Juntos, you agree not to:
 - Use automated systems to access the service in ways that strain it
 - Resell, redistribute, or commercialize Juntos without our written permission
 
+**Juntos has zero tolerance for objectionable content and abusive users.** Do not post or send harassment, hate speech, threats, sexual content, spam, illegal content, or other abusive material. When reported content violates these rules, we remove it and suspend or terminate the account that posted it within 24 hours of the report.
+
 You can report a selected chat message and choose a reason, or block its sender using the Chat controls. Blocking hides messages between the two accounts; it does not remove circle membership or hide all other shared care records. A narrow phrase filter rejects certain abusive chat content but is not comprehensive. Do not assume every harmful message will be detected.
 
-Ricardo Ochoa reviews reports daily and within 24 hours. We may remove violating messages or suspend chat posting following review. Reports are not an emergency-response channel; contact local emergency services for immediate danger. Report data, private review access and the manual closed-report retention process are described in the Privacy Policy.
+Figure 8 Studios reviews reports daily and within 24 hours. Following review, we may also suspend chat posting. Reports are not an emergency-response channel; contact local emergency services for immediate danger. Report data, private review access and the manual closed-report retention process are described in the Privacy Policy.
 
-We may suspend accounts that violate these rules.
+We may suspend or terminate accounts that violate these rules.
 
 ---
 
 ## 8. Pricing and Subscriptions
 
 
-Each care circle receives **25 free AI answers in total**, funded by Ricardo Ochoa and shared by its verified members. This is a question allowance, not a time-based Apple free trial. No subscription starts automatically when those questions are used. The creator and all members who join later use the same circle balance across devices. Joining or rejoining does not create another trial allowance. Paid subscriptions remain associated with the purchasing Juntos account. When this shared allowance is introduced, existing circles receive one new 25-answer launch allocation. Historical per-account usage is retained separately and is not deducted from that new allocation. This is a one-time transition, not a recurring reset.
+Each care circle receives **25 free AI answers in total**, funded by Figure 8 Studios and shared by its verified members. This is a question allowance, not a time-based Apple free trial. No subscription starts automatically when those questions are used. The creator and all members who join later use the same circle balance across devices. Joining or rejoining does not create another trial allowance. Paid subscriptions remain associated with the purchasing Juntos account. When this shared allowance is introduced, existing circles receive one new 25-answer launch allocation. Historical per-account usage is retained separately and is not deducted from that new allocation. This is a one-time transition, not a recurring reset.
 
 Where available for purchase, **Juntos AI Monthly** is **US $7.99 per month**, and **Juntos AI Annual** is **US $79.99 per year**. Each plan includes **50 AI answers per monthly allowance period**. The annual plan is billed annually, with its allowance renewed monthly. Unused monthly questions do not roll over. An active subscription belongs to the purchasing Juntos account, not every member of a care circle. Local prices, currency, and applicable taxes are shown by Apple before purchase.
 
@@ -133,7 +135,7 @@ Subscriptions renew automatically unless canceled through Apple before renewal. 
 
 Only a successfully completed model answer consumes an AI question. A safe retry of the same completed request does not consume a second question. If a response was completed but its delivery was interrupted, it may already be counted; retry the same request to recover it. Deterministic safety notices and allowance refreshes do not consume model questions.
 
-During beta, an offer may be displayed before Apple purchasing is enabled. If the app says purchases are unavailable, it cannot take a subscription payment. Existing beta users will receive the notice and evaluation grace period previously promised before paid access restrictions are introduced.
+If the app says purchases are unavailable, it cannot take a subscription payment.
 
 ---
 
@@ -161,7 +163,7 @@ Some jurisdictions don't allow certain exclusions or limitations. In those cases
 
 ## 11. Indemnification
 
-You agree to defend, indemnify, and hold harmless Ricardo Ochoa and its officers, employees, and agents from any claim arising out of your use of Juntos, your violation of these Terms, your violation of any third party's rights, or any content you submit.
+You agree to defend, indemnify, and hold harmless Figure 8 Studios LLC and its members, managers, officers, employees, and agents from any claim arising out of your use of Juntos, your violation of these Terms, your violation of any third party's rights, or any content you submit.
 
 ---
 
@@ -187,13 +189,13 @@ If any provision of these Terms is found unenforceable, the rest remains in effe
 
 ## 14. Entire Agreement
 
-These Terms, together with the Privacy Policy, constitute the entire agreement between you and Ricardo Ochoa regarding Juntos.
+These Terms, together with the Privacy Policy, constitute the entire agreement between you and Figure 8 Studios LLC regarding Juntos.
 
 ---
 
 ## Contact
 
-Ricardo Ochoa
+Figure 8 Studios LLC
 Email: **carecircle89@icloud.com**
 Legal: **carecircle89@icloud.com**
 

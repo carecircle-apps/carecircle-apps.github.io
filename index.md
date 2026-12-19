@@ -7,9 +7,9 @@ permalink: /
 
 # Juntos
 
-Family-led care coordination for hospitalized or chronically ill loved ones. Built by [Ricardo Ochoa](mailto:carecircle89@icloud.com).
+Family-led care coordination for hospitalized or chronically ill loved ones. Provided by Figure 8 Studios LLC.
 
-Juntos is currently in beta testing through TestFlight. The pages below are the official legal documents that govern your use of the app.
+The pages below are the official legal documents that govern your use of the app.
 
 <div class="callout">
 <strong>Important:</strong> Juntos is not a medical device, not a healthcare provider, and not a substitute for professional medical care. In an emergency, call 911 or your local emergency number.
@@ -22,7 +22,7 @@ Juntos is currently in beta testing through TestFlight. The pages below are the 
 
 ## Get the app
 
-Juntos is being prepared for public release on iOS. Visit our [support page](/support/) for help.
+Juntos / Together is an iPhone app, in English and Spanish. Visit our [support page](/support/) for help.
 
 ## Contact
 
