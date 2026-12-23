@@ -4,7 +4,7 @@ permalink: /legal/privacy/
 title: "Privacy Policy"
 description: "How Juntos handles your data — what we collect, where it lives, and your rights over it."
 ---
-**Updated: December 19, 2026**
+**Updated: December 23, 2026**
 
 Juntos is a family-led care coordination app provided by Figure 8 Studios LLC, a California limited liability company ("Figure 8 Studios," "we," or "us"). This Privacy Policy explains what information we collect, how we use it, where it lives, and your rights over it. It's written to be understood, not just to satisfy a checklist.
 
@@ -58,7 +58,7 @@ Juntos collects information in three categories.
 
 Juntos keeps care records and app state in its private device storage. Context-document content, remembered AI conversation content and saved guided AI drafts use application-level encryption with a key stored in iOS Keychain; this does not mean that every cached field is separately encrypted by Juntos. Device operating-system protections also apply. Your device PIN is stored as a salted hash; authentication session tokens and encryption keys use Keychain. Your password is processed by the authentication service; this statement does not mean the app stores your password in Keychain.
 
-The current iOS app excludes the app's Documents and Application Support folders from device backups. This does not remove copies from older backups or change backups of images already in your personal Photos library. Signing out removes the active session, PIN and visible care data. Account- and circle-scoped care caches and unsent shift updates may remain on this device for the same account's return; ordinary sign-out is not complete device erasure. After successful account deletion, Juntos also runs its local device-data cleanup. Cloud data is managed separately.
+The current iOS app excludes the app's Documents and Application Support folders from device backups. This does not remove copies from older backups or change backups of images already in your personal Photos library. Signing out removes the active session and visible care data. Your PIN, as a salted hash, your Face ID / Touch ID setting and your acceptance of the Terms and this policy stay on this device so the same account can use them again after signing in with its password. Choosing "Forgot PIN", resetting your password or deleting your account removes them. Account- and circle-scoped care caches and unsent shift updates may remain on this device for the same account's return; ordinary sign-out is not complete device erasure. After successful account deletion, Juntos also runs its local device-data cleanup. Cloud data is managed separately.
 
 ### Cloud sync (Supabase)
 
